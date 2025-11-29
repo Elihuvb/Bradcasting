@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+
+.icon {
+  margin-right: 10px;
+}
+
+h1 {
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #4A6DA7;
+}
+
+textarea {
+  border: none;
+  border-bottom: .1px solid #444444;
+  outline: none;
+  resize: vertical;
+  background-color: transparent;
+}
+
+.fecha {
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+  border-radius: 10px;
+  background-color: #292929;
+
+  label:first-child {
+    display: flex;
+    flex-direction: row;
+  }
+
+  label {
+
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+  
+
+    input {
+      padding: 0 20px;
+      border: none;
+      outline: none;
+      font-family: "Raleway", sans-serif;
+      font-weight: lighter;
+      background-color: transparent;
+    }
+
+  }
+  
+}
+
+form {
+
+  width: 100%;
+
+  div {
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+
+
+    h2 {
+      display: flex;
+      align-items: center;
+      color: #4A6DA7;
+    }
+
+    p {
+      font-family: "Raleway", sans-serif;
+      color: #aaaaaa;
+    }
+
+    textarea {
+      min-height: 10vh;
+    }
+  }
+}
