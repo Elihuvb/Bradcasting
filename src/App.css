@@ -17,6 +17,7 @@ textarea {
   border-bottom: .1px solid #444444;
   outline: none;
   resize: vertical;
+  font-family: "raleway", sans-serif;
   background-color: transparent;
 }
 
@@ -73,7 +74,7 @@ form {
 
     p {
       font-family: "Raleway", sans-serif;
-      color: #aaaaaa;
+      color: #cccccc;
     }
 
     textarea {
